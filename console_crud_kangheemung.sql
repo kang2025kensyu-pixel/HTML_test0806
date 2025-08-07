@@ -1,0 +1,14 @@
+-- 社員テーブル(employee)のシーケンス定義
+CREATE SEQUENCE seq_emp
+START WITH 1
+INCREMENT BY 1
+NOMAXVALUE
+NOCYCLE;
+-- 部署テーブル(department)のシーケンス定義
+CREATE SEQUENCE seq_dept
+START WITH 1
+INCREMENT BY 1
+NOMAXVALUE
+NOCYCLE;
+
+SELECT*FROM employee;
